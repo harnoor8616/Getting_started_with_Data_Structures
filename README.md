@@ -318,7 +318,6 @@ The objective is to build the ability to:
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
-
 ## Math
 |  |
 | ------- |
@@ -369,6 +368,7 @@ The objective is to build the ability to:
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0485-max-consecutive-ones) |
@@ -418,6 +418,7 @@ The objective is to build the ability to:
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0036-valid-sudoku) |
+| [0169-majority-element](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0202-happy-number) |
 ## Dynamic Programming
 |  |
@@ -427,6 +428,7 @@ The objective is to build the ability to:
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0169-majority-element) |
 | [0414-third-maximum-number](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0414-third-maximum-number) |
 | [2785-sort-vowels-in-a-string](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/2785-sort-vowels-in-a-string) |
 ## Binary Search
@@ -452,6 +454,18 @@ The objective is to build the ability to:
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0075-sort-colors) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/harnoor8616/Getting_started_with_Data_Structures/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
 
 | # | Problem | Platform | Difficulty | Date Solved | Time |
